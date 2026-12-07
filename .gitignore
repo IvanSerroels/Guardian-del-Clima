@@ -1,0 +1,13 @@
+# Secretos: NUNCA subir las API keys reales
+.env
+
+# Entorno virtual y archivos de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Copias que se regeneran (exportación de la opción 3 y respaldos al consolidar)
+historial_para_excel_*.csv
+historial_global_respaldo_*.csv
+graficos_guardianclima_*.xlsx

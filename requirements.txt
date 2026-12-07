@@ -1,0 +1,13 @@
+﻿# Necesarias para la app
+requests
+python-dotenv
+
+# Interfaz de consola con colores, recuadros y tablas
+# (si falta, la app funciona igual con formato de texto simple)
+rich
+
+# Para generar el Excel con los graficos (opcion 3 del menu)
+openpyxl
+
+# Opcional: SDK oficial de Gemini (si no esta, la app llama a la API con requests)
+# google-genai

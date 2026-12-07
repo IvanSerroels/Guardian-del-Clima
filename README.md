@@ -1,4 +1,3 @@
-
 # GuardianClima ITBA
 
 Aplicación de consola en Python para consultar el clima, guardar un historial global de consultas, ver estadísticas de uso y recibir consejos de vestimenta generados con IA.
